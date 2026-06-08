@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Fundamentals Dashboard</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#2563eb);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:10px;
+    font-size:3rem;
+}
+
+.subtitle{
+    text-align:center;
+    color:#cbd5e1;
+    margin-bottom:40px;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+button{
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(135deg,#3b82f6,#06b6d4);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    transform:translateY(-6px) scale(1.03);
+    box-shadow:0 15px 35px rgba(59,130,246,0.4);
+}
+
+.output-box{
+    margin-top:40px;
+    background:rgba(255,255,255,0.1);
+    border-radius:20px;
+    padding:25px;
+    min-height:180px;
+    color:white;
+    font-size:18px;
+    line-height:1.8;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.footer{
+    margin-top:20px;
+    text-align:center;
+    color:#94a3b8;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>JavaScript Fundamentals</h1>
+
+    <p class="subtitle">
+        Interactive Learning Dashboard
+    </p>
+
+    <div class="buttons">
+
+        <button onclick="showVariables()">
+            📋 Variables & Data Types
+        </button>
+
+        <button onclick="checkEvenOdd()">
+            🔢 Even / Odd Checker
+        </button>
+
+        <button onclick="runFizz()">
+            ⚡ Fizz Program
+        </button>
+
+        <button onclick="guessGame()">
+            🎯 Number Guessing Game
+        </button>
+
+    </div>
+
+    <div class="output-box" id="output">
+        Select a task to begin...
+    </div>
+
+    <div class="footer">
+        Built by Antonio Gladwin Shibu
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
